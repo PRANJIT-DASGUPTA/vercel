@@ -1,0 +1,33 @@
+1. <!DOCTYPE html>: Declares the document type and version of HTML 
+   (HTML5). 
+2. <html lang="en">: The root element of the HTML document, with the 
+   language set to English. 
+3. <head>: Contains meta-information about the document. 
+4. <meta charset="UTF-8">: Specifies the character encoding for the 
+    document (UTF-8). 
+5.  <meta name="viewport" content="width=device-width, initialscale=1.0">: Ensures proper rendering on mobile devices. 
+6.  <title>: Sets the title of the web page displayed in the browser tab. 
+7.  <style>: Contains internal CSS styles for the document. 
+8.  <body>: Contains the content of the HTML document. 
+9.  <form>: Defines a form for user input, containing various fields. 
+10. <div>: Used for grouping content; here, it's used to create sections with 
+    headings and inputs. 
+11. <h2> & <h3>: Header tags for titles and subtitles, with varying sizes. 
+12. <p>: Paragraph tag for blocks of text. 
+13. <label>: Defines a label for an input element, improving accessibility. 
+14. <input>: Represents various input fields: 
+15. type="text": Text input. 
+16. type="number": Numeric input. 
+17. type="date": Date input. 
+18. type="radio": Radio buttons for single-choice selections. 
+19. type="submit": A button to submit the form. 
+20. <center>: Centers the content (though it's deprecated in HTML5; CSS is 
+    preferred). 
+21. <u>: Underlines text. 
+22. body { ... }: Styles applied to the entire body, including font, background 
+    color, and text color. 
+23. form { ... }: Styles applied to the form, such as width, margin, background, 
+    padding, and box shadow for visual appeal.
+24. <link>: Defines a relationship between the current document and an external resource, such as CSS stylesheets.
+25. <button>: Represents a clickable button, allowing users to interact with a web page or submit forms.
+
